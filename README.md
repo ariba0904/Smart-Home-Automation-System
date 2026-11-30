@@ -1,18 +1,3 @@
-
-## Public Dashboard Demo (GitHub Pages)
-
-**Live demo:** https://ariba0904.github.io/Smart-Home-Automation-System/
-
-The public website is a read-only preview of the dashboard interface and displays simulated sample sensor values. It does **not** connect to the physical ESP32 and its door button does not operate the hardware.
-
-- Dashboard source: `web-dashboard/index.html`
-- The hardware-connected dashboard is served by the ESP32 locally at `http://192.168.4.1` when your device is connected to the ESP32 access point.
-- One GitHub Actions workflow deploys only the `web-dashboard` folder: `.github/workflows/pages.yml`.
-- In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
-- Do not add a second Pages deployment workflow (for example, a separate `static.yml`); duplicate workflows can conflict or cancel each other. Keep only `pages.yml`.
-
-The demo data is intentionally simulated so the public page can be viewed without exposing the ESP32 to the internet.
-
 <div align="center">
 
 # 🏠 IoT-Based Smart Home Automation and Protection Using ESP32
@@ -110,6 +95,21 @@ The circuit diagram below is based on the project's supplied wiring plan.
 - `DHT sensor library`
 - `Adafruit Unified Sensor`
 - Built-in ESP32 / Arduino libraries: `Wire`, `SPI`, `WiFi`, `WebServer`
+
+
+## Public Dashboard Demo (GitHub Pages)
+
+**Live demo:** https://ariba0904.github.io/Smart-Home-Automation-System/
+
+The public website is a read-only preview of the dashboard interface and displays simulated sample sensor values. It does **not** connect to the physical ESP32 and its door button does not operate the hardware.
+
+- Dashboard source: `web-dashboard/index.html`
+- The hardware-connected dashboard is served by the ESP32 locally at `http://192.168.4.1` when your device is connected to the ESP32 access point.
+- One GitHub Actions workflow deploys only the `web-dashboard` folder: `.github/workflows/pages.yml`.
+- In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
+- Do not add a second Pages deployment workflow (for example, a separate `static.yml`); duplicate workflows can conflict or cancel each other. Keep only `pages.yml`.
+
+The demo data is intentionally simulated so the public page can be viewed without exposing the ESP32 to the internet.
 
 ## Getting Started
 
