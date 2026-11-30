@@ -1,3 +1,15 @@
+
+## Public Dashboard Demo (GitHub Pages)
+
+A public, read-only preview of the original ESP32 dashboard interface is available after GitHub Pages deployment. It uses **sample sensor values** and does not connect to or control the physical ESP32.
+
+- Dashboard source: `web-dashboard/index.html`
+- The original hardware-connected dashboard remains served by the ESP32 firmware at its local address (`http://192.168.4.1` when connected to the ESP32 access point).
+- GitHub Pages is deployed automatically from the `main` branch by `.github/workflows/pages.yml`.
+- After the first successful workflow run, the public URL will be: `https://ariba0904.github.io/Smart-Home-Automation-System/`
+
+To enable it, open **Settings → Pages** in the repository and select **GitHub Actions** as the build and deployment source.
+
 <div align="center">
 
 # 🏠 IoT-Based Smart Home Automation and Protection Using ESP32
