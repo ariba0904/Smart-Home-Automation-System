@@ -56,6 +56,9 @@ The ESP32 creates its own Wi-Fi access point, so the dashboard can be opened loc
   <img src="images/esp32-wiring-leds-oled.jpg" alt="ESP32 wiring, LEDs, buzzer and OLED" width="48%">
   <img src="images/full-system-dashboard.jpg" alt="Phone dashboard and smart home prototype" width="48%">
 </p>
+<p align="center">
+  <img src="images/pic.jpg" alt="Smart Home Automation System" width="48%">
+</p>
 
 ## Circuit Diagram
 
